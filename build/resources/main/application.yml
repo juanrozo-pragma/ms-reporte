@@ -1,0 +1,18 @@
+server:
+  port: 8083
+spring:
+  application:
+    name: ms-reporte
+
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/reporte_db
+      database: reporte_db
+
+  main:
+    banner-mode: off
+ms:
+  persona:
+    url: http://localhost:8084
+  capacidad:
+    url: http://localhost:8081
